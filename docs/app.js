@@ -266,9 +266,13 @@ function renderResult(result, card, meta) {
   } else {
     const rawId = result.fields.national_id && result.fields.national_id.value;
     const found = rawId ? core.digitsOnly(rawId) : "";
-    derived.innerHTML = found
-      ? `<p class="muted">الرقم القومي ماقراش كامل: المحرك لقى ${found.length} أرقام بس (${found}). ١٤ رقم مطلوبين عشان نطلع تاريخ الميلاد والمحافظة.</p>`
-      : '<p class="muted">الرقم القومي ماقراش، فمفيش تاريخ ميلاد ولا محافظة.</p>';
+    if (result.side === "back" && !found) {
+      derived.innerHTML = '<p class="muted">دي ضهر البطاقة: الرقم القومي مطبوع على الوش، فمفيش منه تاريخ ميلاد ولا محافظة هنا.</p>';
+    } else if (found) {
+      derived.innerHTML = `<p class="muted">الرقم القومي ماقراش كامل: المحرك لقى ${found.length} أرقام بس (${found}). ١٤ رقم مطلوبين عشان نطلع تاريخ الميلاد والمحافظة.</p>`;
+    } else {
+      derived.innerHTML = '<p class="muted">الرقم القومي ماقراش، فمفيش تاريخ ميلاد ولا محافظة.</p>';
+    }
   }
 
   // raw lines, for anyone who wants to check the OCR
