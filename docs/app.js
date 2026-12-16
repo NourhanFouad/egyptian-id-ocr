@@ -165,7 +165,13 @@ function renderResult(result, card, meta) {
   host.hidden = false;
 
   const banner = el("verdict");
-  if (result.needs_better_photo) {
+  const idOnly =
+    result.reasons.length > 0 && result.reasons.every((r) => r.startsWith("national ID"));
+  if (result.needs_better_photo && idOnly) {
+    banner.className = "verdict warn";
+    banner.innerHTML =
+      '<strong>الحقول اتقرت، والرقم القومي لأ</strong><span>المحرك اللي شغال في المتصفح مابيقراش الأرقام العربية (٠١٢٣) اللي الرقم مطبوع بيها، فمش بندّي تاريخ ميلاد ولا محافظة بدل ما نخمّن. النسخة المحلية بتقراه بـ EasyOCR.</span>';
+  } else if (result.needs_better_photo) {
     banner.className = "verdict warn";
     banner.innerHTML =
       '<strong>الصورة مش واضحة كفاية</strong><span>الحقول اللي تحت اتقرت، والباقي سابه فاضي بدل ما يخمّن.</span>';
@@ -202,6 +208,9 @@ function renderResult(result, card, meta) {
   for (const key of order) {
     const field = result.fields[key];
     if (!field || !field.value) continue;
+    // a 9-digit "number" is not a national ID: show the miss in the derived
+    // panel instead of passing a wrong value off as a field
+    if (key === "national_id" && core.digitsOnly(field.value).length !== 14) continue;
     const [ar, en] = FIELD_LABELS[key] || [key, key];
     const row = document.createElement("div");
     row.className = "field";
@@ -238,7 +247,11 @@ function renderResult(result, card, meta) {
       derived.appendChild(row);
     }
   } else {
-    derived.innerHTML = '<p class="muted">الرقم القومي ماقراش، فمفيش تاريخ ميلاد ولا محافظة.</p>';
+    const rawId = result.fields.national_id && result.fields.national_id.value;
+    const found = rawId ? core.digitsOnly(rawId) : "";
+    derived.innerHTML = found
+      ? `<p class="muted">الرقم القومي ماقراش كامل: المحرك لقى ${found.length} أرقام بس (${found}). ١٤ رقم مطلوبين عشان نطلع تاريخ الميلاد والمحافظة.</p>`
+      : '<p class="muted">الرقم القومي ماقراش، فمفيش تاريخ ميلاد ولا محافظة.</p>';
   }
 
   // raw lines, for anyone who wants to check the OCR
