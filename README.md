@@ -173,6 +173,37 @@ pip install easyocr                                         # pulls torch
 pip install "numpy<2" paddlepaddle==2.6.2 paddleocr==2.7.3   # paddle needs numpy<2
 ```
 
+## Browser demo (no install, runs on the phone)
+
+<https://nourhanfouad.github.io/egyptian-id-ocr/> — open it on a phone, take a
+photo of the card or pick one, and the whole read happens in the tab: card
+detection, perspective correction, OCR with tesseract.js and the Arabic
+traineddata, field parsing and the same national-ID validation. The photo and
+the text never leave the device: nothing is uploaded, there is no analytics and
+no storage, and a Content-Security-Policy limits the page's network to the
+engine and language files it downloads.
+
+It is the light version, and the measured numbers say so. On the same 12 sample
+photos, with the same scoring as the table above
+(`benchmarks/browser-demo-results.json`):
+
+| Reading | Overall | Name | Address | National ID |
+|---|---|---|---|---|
+| **Browser demo (tesseract.js)** | **58.3%** | 83% | 100% | 0% |
+| Local Tesseract, same engine family | 55.0% | 67% | 100% | 0% |
+| Local EasyOCR | 91.7% | 67% | 100% | 100% |
+| Local ensemble | 98.3% | 100% | 100% | 100% |
+
+The gap is one field: the card prints Arabic-Indic numerals (٠١٢٣٤٥٦٧٨٩) and
+Tesseract's Arabic model misreads them, so in the browser the birth date,
+governorate and sex are unavailable rather than wrong. Reading that number is
+what EasyOCR is for locally. Reproduce the browser figure with:
+
+```bash
+npm install tesseract.js@5 pngjs jpeg-js
+node scripts/measure_browser_demo.mjs --samples /tmp/samples --cards 2
+```
+
 ## Regenerate the samples and re-run the benchmark
 
 ```bash
@@ -196,7 +227,8 @@ egyptian_id_ocr/
   pipeline.py     CardReader: photo in, structured result out
   cli.py          command line entry point
 app.py            Streamlit demo
-scripts/          sample generator, benchmark harness
+docs/             browser demo: index.html, app.js, demo-core.js, sample cards
+scripts/          sample generator, benchmark harness, browser-demo measurement
 tests/            pytest suite
 data/samples/     generated cards and labels.json
 benchmarks/       results.json and per-image records
