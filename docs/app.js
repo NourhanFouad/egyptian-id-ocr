@@ -150,7 +150,8 @@ const FIELD_LABELS = {
 const GENDER = { male: ["ذكر", "male"], female: ["أنثى", "female"] };
 
 function setStatus(text) {
-  el("status").textContent = text || "";
+  const node = el("statusText") || el("status");
+  if (node) node.textContent = text || "";
 }
 
 function confClass(conf) {
