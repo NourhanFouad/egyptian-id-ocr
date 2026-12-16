@@ -402,6 +402,7 @@ export function buildResult(lines, side, opts = {}) {
   for (const f of missing) reasons.push(`required field '${f}' not found`);
 
   let parsed = null;
+  const idIsRequired = (REQUIRED[side] || REQUIRED.auto).includes("national_id");
   if (fields.national_id && fields.national_id.value) {
     const repaired = best14(fields.national_id.value);
     if (repaired.digits && repaired.digits !== fields.national_id.value) {
@@ -412,7 +413,7 @@ export function buildResult(lines, side, opts = {}) {
     if (!parsed.valid) {
       reasons.push(`national ID: ${parsed.reasons.join("; ")}`);
     }
-  } else {
+  } else if (idIsRequired) {
     reasons.push("national ID: no 14-digit run found");
   }
 
