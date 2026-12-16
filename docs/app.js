@@ -149,6 +149,23 @@ const FIELD_LABELS = {
 
 const GENDER = { male: ["ذكر", "male"], female: ["أنثى", "female"] };
 
+const REASON_TEXT = [
+  [/^card edges not found/, "حواف البطاقة مش واضحة، فاتقرت الصورة كلها"],
+  [/^no text was found/, "مفيش نص ظاهر في الصورة"],
+  [/^text is too faint \(mean confidence ([\d.]+)\)/, (m) => `النص باهت (متوسط الثقة ${Math.round(Number(m[1]))}%)`],
+  [/^required field '([a-z_]+)' not found/, (m) => `حقل مطلوب مش مقروء: ${(FIELD_LABELS[m[1]] || [m[1]])[0]}`],
+  [/^national ID: no 14-digit run found/, "الرقم القومي: مفيش ١٤ رقم متصلين"],
+  [/^national ID: (.*)$/, (m) => `الرقم القومي: ${m[1]}`],
+];
+
+function reasonText(reason) {
+  for (const [pattern, out] of REASON_TEXT) {
+    const m = reason.match(pattern);
+    if (m) return typeof out === "function" ? out(m) : out;
+  }
+  return reason;
+}
+
 function setStatus(text) {
   const node = el("statusText") || el("status");
   if (node) node.textContent = text || "";
@@ -186,7 +203,7 @@ function renderResult(result, card, meta) {
     const ul = document.createElement("ul");
     for (const reason of result.reasons) {
       const li = document.createElement("li");
-      li.textContent = reason;
+      li.textContent = reasonText(reason);
       ul.appendChild(li);
     }
     reasons.appendChild(ul);
