@@ -1,0 +1,1538 @@
+[
+ {
+  "image": "front_00_clean.jpg",
+  "side": "front",
+  "augmentation": "clean",
+  "fields": {
+   "name": "مصطفى الشامي",
+   "address": "66 شارع الجيش - المعادي - الإسكندرية",
+   "national_id": "26409040260912",
+   "birth_date": "1964-09-04",
+   "governorate": "الإسكندرية",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "موظف"
+  }
+ },
+ {
+  "image": "front_00_skew.jpg",
+  "side": "front",
+  "augmentation": "skew",
+  "fields": {
+   "name": "مصطفى الشامي",
+   "address": "66 شارع الجيش - المعادي - الإسكندرية",
+   "national_id": "26409040260912",
+   "birth_date": "1964-09-04",
+   "governorate": "الإسكندرية",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "موظف"
+  }
+ },
+ {
+  "image": "front_00_lowlight.jpg",
+  "side": "front",
+  "augmentation": "lowlight",
+  "fields": {
+   "name": "مصطفى الشامي",
+   "address": "66 شارع الجيش - المعادي - الإسكندرية",
+   "national_id": "26409040260912",
+   "birth_date": "1964-09-04",
+   "governorate": "الإسكندرية",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "موظف"
+  }
+ },
+ {
+  "image": "front_00_blur.jpg",
+  "side": "front",
+  "augmentation": "blur",
+  "fields": {
+   "name": "مصطفى الشامي",
+   "address": "66 شارع الجيش - المعادي - الإسكندرية",
+   "national_id": "26409040260912",
+   "birth_date": "1964-09-04",
+   "governorate": "الإسكندرية",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "موظف"
+  }
+ },
+ {
+  "image": "front_00_cropped.jpg",
+  "side": "front",
+  "augmentation": "cropped",
+  "fields": {
+   "name": "مصطفى الشامي",
+   "address": "66 شارع الجيش - المعادي - الإسكندرية",
+   "national_id": "26409040260912",
+   "birth_date": "1964-09-04",
+   "governorate": "الإسكندرية",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "موظف"
+  }
+ },
+ {
+  "image": "front_00_rotate90.jpg",
+  "side": "front",
+  "augmentation": "rotate90",
+  "fields": {
+   "name": "مصطفى الشامي",
+   "address": "66 شارع الجيش - المعادي - الإسكندرية",
+   "national_id": "26409040260912",
+   "birth_date": "1964-09-04",
+   "governorate": "الإسكندرية",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "موظف"
+  }
+ },
+ {
+  "image": "front_00_rotate180.jpg",
+  "side": "front",
+  "augmentation": "rotate180",
+  "fields": {
+   "name": "مصطفى الشامي",
+   "address": "66 شارع الجيش - المعادي - الإسكندرية",
+   "national_id": "26409040260912",
+   "birth_date": "1964-09-04",
+   "governorate": "الإسكندرية",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "موظف"
+  }
+ },
+ {
+  "image": "front_00_rotate270.jpg",
+  "side": "front",
+  "augmentation": "rotate270",
+  "fields": {
+   "name": "مصطفى الشامي",
+   "address": "66 شارع الجيش - المعادي - الإسكندرية",
+   "national_id": "26409040260912",
+   "birth_date": "1964-09-04",
+   "governorate": "الإسكندرية",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "موظف"
+  }
+ },
+ {
+  "image": "front_01_clean.jpg",
+  "side": "front",
+  "augmentation": "clean",
+  "fields": {
+   "name": "محمود الجندي",
+   "address": "22 شارع الجمهورية - سموحة - المنيا",
+   "national_id": "26304032435219",
+   "birth_date": "1963-04-03",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_01_skew.jpg",
+  "side": "front",
+  "augmentation": "skew",
+  "fields": {
+   "name": "محمود الجندي",
+   "address": "22 شارع الجمهورية - سموحة - المنيا",
+   "national_id": "26304032435219",
+   "birth_date": "1963-04-03",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_01_lowlight.jpg",
+  "side": "front",
+  "augmentation": "lowlight",
+  "fields": {
+   "name": "محمود الجندي",
+   "address": "22 شارع الجمهورية - سموحة - المنيا",
+   "national_id": "26304032435219",
+   "birth_date": "1963-04-03",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_01_blur.jpg",
+  "side": "front",
+  "augmentation": "blur",
+  "fields": {
+   "name": "محمود الجندي",
+   "address": "22 شارع الجمهورية - سموحة - المنيا",
+   "national_id": "26304032435219",
+   "birth_date": "1963-04-03",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_01_cropped.jpg",
+  "side": "front",
+  "augmentation": "cropped",
+  "fields": {
+   "name": "محمود الجندي",
+   "address": "22 شارع الجمهورية - سموحة - المنيا",
+   "national_id": "26304032435219",
+   "birth_date": "1963-04-03",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_01_rotate90.jpg",
+  "side": "front",
+  "augmentation": "rotate90",
+  "fields": {
+   "name": "محمود الجندي",
+   "address": "22 شارع الجمهورية - سموحة - المنيا",
+   "national_id": "26304032435219",
+   "birth_date": "1963-04-03",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_01_rotate180.jpg",
+  "side": "front",
+  "augmentation": "rotate180",
+  "fields": {
+   "name": "محمود الجندي",
+   "address": "22 شارع الجمهورية - سموحة - المنيا",
+   "national_id": "26304032435219",
+   "birth_date": "1963-04-03",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_01_rotate270.jpg",
+  "side": "front",
+  "augmentation": "rotate270",
+  "fields": {
+   "name": "محمود الجندي",
+   "address": "22 شارع الجمهورية - سموحة - المنيا",
+   "national_id": "26304032435219",
+   "birth_date": "1963-04-03",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_02_clean.jpg",
+  "side": "front",
+  "augmentation": "clean",
+  "fields": {
+   "name": "مي الشامي",
+   "address": "58 شارع الهرم - المعادي - أسوان",
+   "national_id": "26809052886726",
+   "birth_date": "1968-09-05",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "طالب"
+  }
+ },
+ {
+  "image": "front_02_skew.jpg",
+  "side": "front",
+  "augmentation": "skew",
+  "fields": {
+   "name": "مي الشامي",
+   "address": "58 شارع الهرم - المعادي - أسوان",
+   "national_id": "26809052886726",
+   "birth_date": "1968-09-05",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "طالب"
+  }
+ },
+ {
+  "image": "front_02_lowlight.jpg",
+  "side": "front",
+  "augmentation": "lowlight",
+  "fields": {
+   "name": "مي الشامي",
+   "address": "58 شارع الهرم - المعادي - أسوان",
+   "national_id": "26809052886726",
+   "birth_date": "1968-09-05",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "طالب"
+  }
+ },
+ {
+  "image": "front_02_blur.jpg",
+  "side": "front",
+  "augmentation": "blur",
+  "fields": {
+   "name": "مي الشامي",
+   "address": "58 شارع الهرم - المعادي - أسوان",
+   "national_id": "26809052886726",
+   "birth_date": "1968-09-05",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "طالب"
+  }
+ },
+ {
+  "image": "front_02_cropped.jpg",
+  "side": "front",
+  "augmentation": "cropped",
+  "fields": {
+   "name": "مي الشامي",
+   "address": "58 شارع الهرم - المعادي - أسوان",
+   "national_id": "26809052886726",
+   "birth_date": "1968-09-05",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "طالب"
+  }
+ },
+ {
+  "image": "front_02_rotate90.jpg",
+  "side": "front",
+  "augmentation": "rotate90",
+  "fields": {
+   "name": "مي الشامي",
+   "address": "58 شارع الهرم - المعادي - أسوان",
+   "national_id": "26809052886726",
+   "birth_date": "1968-09-05",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "طالب"
+  }
+ },
+ {
+  "image": "front_02_rotate180.jpg",
+  "side": "front",
+  "augmentation": "rotate180",
+  "fields": {
+   "name": "مي الشامي",
+   "address": "58 شارع الهرم - المعادي - أسوان",
+   "national_id": "26809052886726",
+   "birth_date": "1968-09-05",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "طالب"
+  }
+ },
+ {
+  "image": "front_02_rotate270.jpg",
+  "side": "front",
+  "augmentation": "rotate270",
+  "fields": {
+   "name": "مي الشامي",
+   "address": "58 شارع الهرم - المعادي - أسوان",
+   "national_id": "26809052886726",
+   "birth_date": "1968-09-05",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "طالب"
+  }
+ },
+ {
+  "image": "front_03_clean.jpg",
+  "side": "front",
+  "augmentation": "clean",
+  "fields": {
+   "name": "مصطفى عبد الله",
+   "address": "66 شارع الجيش - طنطا - الفيوم",
+   "national_id": "26105022303516",
+   "birth_date": "1961-05-02",
+   "governorate": "الفيوم",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "front_03_skew.jpg",
+  "side": "front",
+  "augmentation": "skew",
+  "fields": {
+   "name": "مصطفى عبد الله",
+   "address": "66 شارع الجيش - طنطا - الفيوم",
+   "national_id": "26105022303516",
+   "birth_date": "1961-05-02",
+   "governorate": "الفيوم",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "front_03_lowlight.jpg",
+  "side": "front",
+  "augmentation": "lowlight",
+  "fields": {
+   "name": "مصطفى عبد الله",
+   "address": "66 شارع الجيش - طنطا - الفيوم",
+   "national_id": "26105022303516",
+   "birth_date": "1961-05-02",
+   "governorate": "الفيوم",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "front_03_blur.jpg",
+  "side": "front",
+  "augmentation": "blur",
+  "fields": {
+   "name": "مصطفى عبد الله",
+   "address": "66 شارع الجيش - طنطا - الفيوم",
+   "national_id": "26105022303516",
+   "birth_date": "1961-05-02",
+   "governorate": "الفيوم",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "front_03_cropped.jpg",
+  "side": "front",
+  "augmentation": "cropped",
+  "fields": {
+   "name": "مصطفى عبد الله",
+   "address": "66 شارع الجيش - طنطا - الفيوم",
+   "national_id": "26105022303516",
+   "birth_date": "1961-05-02",
+   "governorate": "الفيوم",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "front_03_rotate90.jpg",
+  "side": "front",
+  "augmentation": "rotate90",
+  "fields": {
+   "name": "مصطفى عبد الله",
+   "address": "66 شارع الجيش - طنطا - الفيوم",
+   "national_id": "26105022303516",
+   "birth_date": "1961-05-02",
+   "governorate": "الفيوم",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "front_03_rotate180.jpg",
+  "side": "front",
+  "augmentation": "rotate180",
+  "fields": {
+   "name": "مصطفى عبد الله",
+   "address": "66 شارع الجيش - طنطا - الفيوم",
+   "national_id": "26105022303516",
+   "birth_date": "1961-05-02",
+   "governorate": "الفيوم",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "front_03_rotate270.jpg",
+  "side": "front",
+  "augmentation": "rotate270",
+  "fields": {
+   "name": "مصطفى عبد الله",
+   "address": "66 شارع الجيش - طنطا - الفيوم",
+   "national_id": "26105022303516",
+   "birth_date": "1961-05-02",
+   "governorate": "الفيوم",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسلم",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "front_04_clean.jpg",
+  "side": "front",
+  "augmentation": "clean",
+  "fields": {
+   "name": "يوسف عبد العزيز",
+   "address": "9 شارع الجلاء - المنصورة - الجيزة",
+   "national_id": "29910052103016",
+   "birth_date": "1999-10-05",
+   "governorate": "الجيزة",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "معلمة"
+  }
+ },
+ {
+  "image": "front_04_skew.jpg",
+  "side": "front",
+  "augmentation": "skew",
+  "fields": {
+   "name": "يوسف عبد العزيز",
+   "address": "9 شارع الجلاء - المنصورة - الجيزة",
+   "national_id": "29910052103016",
+   "birth_date": "1999-10-05",
+   "governorate": "الجيزة",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "معلمة"
+  }
+ },
+ {
+  "image": "front_04_lowlight.jpg",
+  "side": "front",
+  "augmentation": "lowlight",
+  "fields": {
+   "name": "يوسف عبد العزيز",
+   "address": "9 شارع الجلاء - المنصورة - الجيزة",
+   "national_id": "29910052103016",
+   "birth_date": "1999-10-05",
+   "governorate": "الجيزة",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "معلمة"
+  }
+ },
+ {
+  "image": "front_04_blur.jpg",
+  "side": "front",
+  "augmentation": "blur",
+  "fields": {
+   "name": "يوسف عبد العزيز",
+   "address": "9 شارع الجلاء - المنصورة - الجيزة",
+   "national_id": "29910052103016",
+   "birth_date": "1999-10-05",
+   "governorate": "الجيزة",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "معلمة"
+  }
+ },
+ {
+  "image": "front_04_cropped.jpg",
+  "side": "front",
+  "augmentation": "cropped",
+  "fields": {
+   "name": "يوسف عبد العزيز",
+   "address": "9 شارع الجلاء - المنصورة - الجيزة",
+   "national_id": "29910052103016",
+   "birth_date": "1999-10-05",
+   "governorate": "الجيزة",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "معلمة"
+  }
+ },
+ {
+  "image": "front_04_rotate90.jpg",
+  "side": "front",
+  "augmentation": "rotate90",
+  "fields": {
+   "name": "يوسف عبد العزيز",
+   "address": "9 شارع الجلاء - المنصورة - الجيزة",
+   "national_id": "29910052103016",
+   "birth_date": "1999-10-05",
+   "governorate": "الجيزة",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "معلمة"
+  }
+ },
+ {
+  "image": "front_04_rotate180.jpg",
+  "side": "front",
+  "augmentation": "rotate180",
+  "fields": {
+   "name": "يوسف عبد العزيز",
+   "address": "9 شارع الجلاء - المنصورة - الجيزة",
+   "national_id": "29910052103016",
+   "birth_date": "1999-10-05",
+   "governorate": "الجيزة",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "معلمة"
+  }
+ },
+ {
+  "image": "front_04_rotate270.jpg",
+  "side": "front",
+  "augmentation": "rotate270",
+  "fields": {
+   "name": "يوسف عبد العزيز",
+   "address": "9 شارع الجلاء - المنصورة - الجيزة",
+   "national_id": "29910052103016",
+   "birth_date": "1999-10-05",
+   "governorate": "الجيزة",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "معلمة"
+  }
+ },
+ {
+  "image": "front_05_clean.jpg",
+  "side": "front",
+  "augmentation": "clean",
+  "fields": {
+   "name": "شريف حسنين",
+   "address": "37 شارع الثورة - مدينة نصر - المنيا",
+   "national_id": "27706252411110",
+   "birth_date": "1977-06-25",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_05_skew.jpg",
+  "side": "front",
+  "augmentation": "skew",
+  "fields": {
+   "name": "شريف حسنين",
+   "address": "37 شارع الثورة - مدينة نصر - المنيا",
+   "national_id": "27706252411110",
+   "birth_date": "1977-06-25",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_05_lowlight.jpg",
+  "side": "front",
+  "augmentation": "lowlight",
+  "fields": {
+   "name": "شريف حسنين",
+   "address": "37 شارع الثورة - مدينة نصر - المنيا",
+   "national_id": "27706252411110",
+   "birth_date": "1977-06-25",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_05_blur.jpg",
+  "side": "front",
+  "augmentation": "blur",
+  "fields": {
+   "name": "شريف حسنين",
+   "address": "37 شارع الثورة - مدينة نصر - المنيا",
+   "national_id": "27706252411110",
+   "birth_date": "1977-06-25",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_05_cropped.jpg",
+  "side": "front",
+  "augmentation": "cropped",
+  "fields": {
+   "name": "شريف حسنين",
+   "address": "37 شارع الثورة - مدينة نصر - المنيا",
+   "national_id": "27706252411110",
+   "birth_date": "1977-06-25",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_05_rotate90.jpg",
+  "side": "front",
+  "augmentation": "rotate90",
+  "fields": {
+   "name": "شريف حسنين",
+   "address": "37 شارع الثورة - مدينة نصر - المنيا",
+   "national_id": "27706252411110",
+   "birth_date": "1977-06-25",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_05_rotate180.jpg",
+  "side": "front",
+  "augmentation": "rotate180",
+  "fields": {
+   "name": "شريف حسنين",
+   "address": "37 شارع الثورة - مدينة نصر - المنيا",
+   "national_id": "27706252411110",
+   "birth_date": "1977-06-25",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "front_05_rotate270.jpg",
+  "side": "front",
+  "augmentation": "rotate270",
+  "fields": {
+   "name": "شريف حسنين",
+   "address": "37 شارع الثورة - مدينة نصر - المنيا",
+   "national_id": "27706252411110",
+   "birth_date": "1977-06-25",
+   "governorate": "المنيا",
+   "gender": "male",
+   "marital_status": "ارمل",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_00_clean.jpg",
+  "side": "back",
+  "augmentation": "clean",
+  "fields": {
+   "name": "سلمى السيد",
+   "address": "55 شارع الجمهورية - شبرا - دمياط",
+   "national_id": "26002091114225",
+   "birth_date": "1960-02-09",
+   "governorate": "دمياط",
+   "gender": "female",
+   "marital_status": "مطلقة",
+   "religion": "مسيحي",
+   "profession": "صيدلي"
+  }
+ },
+ {
+  "image": "back_00_skew.jpg",
+  "side": "back",
+  "augmentation": "skew",
+  "fields": {
+   "name": "سلمى السيد",
+   "address": "55 شارع الجمهورية - شبرا - دمياط",
+   "national_id": "26002091114225",
+   "birth_date": "1960-02-09",
+   "governorate": "دمياط",
+   "gender": "female",
+   "marital_status": "مطلقة",
+   "religion": "مسيحي",
+   "profession": "صيدلي"
+  }
+ },
+ {
+  "image": "back_00_lowlight.jpg",
+  "side": "back",
+  "augmentation": "lowlight",
+  "fields": {
+   "name": "سلمى السيد",
+   "address": "55 شارع الجمهورية - شبرا - دمياط",
+   "national_id": "26002091114225",
+   "birth_date": "1960-02-09",
+   "governorate": "دمياط",
+   "gender": "female",
+   "marital_status": "مطلقة",
+   "religion": "مسيحي",
+   "profession": "صيدلي"
+  }
+ },
+ {
+  "image": "back_00_blur.jpg",
+  "side": "back",
+  "augmentation": "blur",
+  "fields": {
+   "name": "سلمى السيد",
+   "address": "55 شارع الجمهورية - شبرا - دمياط",
+   "national_id": "26002091114225",
+   "birth_date": "1960-02-09",
+   "governorate": "دمياط",
+   "gender": "female",
+   "marital_status": "مطلقة",
+   "religion": "مسيحي",
+   "profession": "صيدلي"
+  }
+ },
+ {
+  "image": "back_00_cropped.jpg",
+  "side": "back",
+  "augmentation": "cropped",
+  "fields": {
+   "name": "سلمى السيد",
+   "address": "55 شارع الجمهورية - شبرا - دمياط",
+   "national_id": "26002091114225",
+   "birth_date": "1960-02-09",
+   "governorate": "دمياط",
+   "gender": "female",
+   "marital_status": "مطلقة",
+   "religion": "مسيحي",
+   "profession": "صيدلي"
+  }
+ },
+ {
+  "image": "back_00_rotate90.jpg",
+  "side": "back",
+  "augmentation": "rotate90",
+  "fields": {
+   "name": "سلمى السيد",
+   "address": "55 شارع الجمهورية - شبرا - دمياط",
+   "national_id": "26002091114225",
+   "birth_date": "1960-02-09",
+   "governorate": "دمياط",
+   "gender": "female",
+   "marital_status": "مطلقة",
+   "religion": "مسيحي",
+   "profession": "صيدلي"
+  }
+ },
+ {
+  "image": "back_00_rotate180.jpg",
+  "side": "back",
+  "augmentation": "rotate180",
+  "fields": {
+   "name": "سلمى السيد",
+   "address": "55 شارع الجمهورية - شبرا - دمياط",
+   "national_id": "26002091114225",
+   "birth_date": "1960-02-09",
+   "governorate": "دمياط",
+   "gender": "female",
+   "marital_status": "مطلقة",
+   "religion": "مسيحي",
+   "profession": "صيدلي"
+  }
+ },
+ {
+  "image": "back_00_rotate270.jpg",
+  "side": "back",
+  "augmentation": "rotate270",
+  "fields": {
+   "name": "سلمى السيد",
+   "address": "55 شارع الجمهورية - شبرا - دمياط",
+   "national_id": "26002091114225",
+   "birth_date": "1960-02-09",
+   "governorate": "دمياط",
+   "gender": "female",
+   "marital_status": "مطلقة",
+   "religion": "مسيحي",
+   "profession": "صيدلي"
+  }
+ },
+ {
+  "image": "back_01_clean.jpg",
+  "side": "back",
+  "augmentation": "clean",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "28 شارع سعد زغلول - المعادي - القليوبية",
+   "national_id": "26206111424123",
+   "birth_date": "1962-06-11",
+   "governorate": "القليوبية",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "مهندس برمجيات"
+  }
+ },
+ {
+  "image": "back_01_skew.jpg",
+  "side": "back",
+  "augmentation": "skew",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "28 شارع سعد زغلول - المعادي - القليوبية",
+   "national_id": "26206111424123",
+   "birth_date": "1962-06-11",
+   "governorate": "القليوبية",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "مهندس برمجيات"
+  }
+ },
+ {
+  "image": "back_01_lowlight.jpg",
+  "side": "back",
+  "augmentation": "lowlight",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "28 شارع سعد زغلول - المعادي - القليوبية",
+   "national_id": "26206111424123",
+   "birth_date": "1962-06-11",
+   "governorate": "القليوبية",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "مهندس برمجيات"
+  }
+ },
+ {
+  "image": "back_01_blur.jpg",
+  "side": "back",
+  "augmentation": "blur",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "28 شارع سعد زغلول - المعادي - القليوبية",
+   "national_id": "26206111424123",
+   "birth_date": "1962-06-11",
+   "governorate": "القليوبية",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "مهندس برمجيات"
+  }
+ },
+ {
+  "image": "back_01_cropped.jpg",
+  "side": "back",
+  "augmentation": "cropped",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "28 شارع سعد زغلول - المعادي - القليوبية",
+   "national_id": "26206111424123",
+   "birth_date": "1962-06-11",
+   "governorate": "القليوبية",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "مهندس برمجيات"
+  }
+ },
+ {
+  "image": "back_01_rotate90.jpg",
+  "side": "back",
+  "augmentation": "rotate90",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "28 شارع سعد زغلول - المعادي - القليوبية",
+   "national_id": "26206111424123",
+   "birth_date": "1962-06-11",
+   "governorate": "القليوبية",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "مهندس برمجيات"
+  }
+ },
+ {
+  "image": "back_01_rotate180.jpg",
+  "side": "back",
+  "augmentation": "rotate180",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "28 شارع سعد زغلول - المعادي - القليوبية",
+   "national_id": "26206111424123",
+   "birth_date": "1962-06-11",
+   "governorate": "القليوبية",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "مهندس برمجيات"
+  }
+ },
+ {
+  "image": "back_01_rotate270.jpg",
+  "side": "back",
+  "augmentation": "rotate270",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "28 شارع سعد زغلول - المعادي - القليوبية",
+   "national_id": "26206111424123",
+   "birth_date": "1962-06-11",
+   "governorate": "القليوبية",
+   "gender": "female",
+   "marital_status": "عزباء",
+   "religion": "مسلم",
+   "profession": "مهندس برمجيات"
+  }
+ },
+ {
+  "image": "back_02_clean.jpg",
+  "side": "back",
+  "augmentation": "clean",
+  "fields": {
+   "name": "دعاء الشاذلي",
+   "address": "85 شارع الهرم - المعادي - أسوان",
+   "national_id": "26501252883522",
+   "birth_date": "1965-01-25",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_02_skew.jpg",
+  "side": "back",
+  "augmentation": "skew",
+  "fields": {
+   "name": "دعاء الشاذلي",
+   "address": "85 شارع الهرم - المعادي - أسوان",
+   "national_id": "26501252883522",
+   "birth_date": "1965-01-25",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_02_lowlight.jpg",
+  "side": "back",
+  "augmentation": "lowlight",
+  "fields": {
+   "name": "دعاء الشاذلي",
+   "address": "85 شارع الهرم - المعادي - أسوان",
+   "national_id": "26501252883522",
+   "birth_date": "1965-01-25",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_02_blur.jpg",
+  "side": "back",
+  "augmentation": "blur",
+  "fields": {
+   "name": "دعاء الشاذلي",
+   "address": "85 شارع الهرم - المعادي - أسوان",
+   "national_id": "26501252883522",
+   "birth_date": "1965-01-25",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_02_cropped.jpg",
+  "side": "back",
+  "augmentation": "cropped",
+  "fields": {
+   "name": "دعاء الشاذلي",
+   "address": "85 شارع الهرم - المعادي - أسوان",
+   "national_id": "26501252883522",
+   "birth_date": "1965-01-25",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_02_rotate90.jpg",
+  "side": "back",
+  "augmentation": "rotate90",
+  "fields": {
+   "name": "دعاء الشاذلي",
+   "address": "85 شارع الهرم - المعادي - أسوان",
+   "national_id": "26501252883522",
+   "birth_date": "1965-01-25",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_02_rotate180.jpg",
+  "side": "back",
+  "augmentation": "rotate180",
+  "fields": {
+   "name": "دعاء الشاذلي",
+   "address": "85 شارع الهرم - المعادي - أسوان",
+   "national_id": "26501252883522",
+   "birth_date": "1965-01-25",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_02_rotate270.jpg",
+  "side": "back",
+  "augmentation": "rotate270",
+  "fields": {
+   "name": "دعاء الشاذلي",
+   "address": "85 شارع الهرم - المعادي - أسوان",
+   "national_id": "26501252883522",
+   "birth_date": "1965-01-25",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_03_clean.jpg",
+  "side": "back",
+  "augmentation": "clean",
+  "fields": {
+   "name": "منى النجار",
+   "address": "70 شارع النيل - الزقازيق - الجيزة",
+   "national_id": "26405212108926",
+   "birth_date": "1964-05-21",
+   "governorate": "الجيزة",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_03_skew.jpg",
+  "side": "back",
+  "augmentation": "skew",
+  "fields": {
+   "name": "منى النجار",
+   "address": "70 شارع النيل - الزقازيق - الجيزة",
+   "national_id": "26405212108926",
+   "birth_date": "1964-05-21",
+   "governorate": "الجيزة",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_03_lowlight.jpg",
+  "side": "back",
+  "augmentation": "lowlight",
+  "fields": {
+   "name": "منى النجار",
+   "address": "70 شارع النيل - الزقازيق - الجيزة",
+   "national_id": "26405212108926",
+   "birth_date": "1964-05-21",
+   "governorate": "الجيزة",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_03_blur.jpg",
+  "side": "back",
+  "augmentation": "blur",
+  "fields": {
+   "name": "منى النجار",
+   "address": "70 شارع النيل - الزقازيق - الجيزة",
+   "national_id": "26405212108926",
+   "birth_date": "1964-05-21",
+   "governorate": "الجيزة",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_03_cropped.jpg",
+  "side": "back",
+  "augmentation": "cropped",
+  "fields": {
+   "name": "منى النجار",
+   "address": "70 شارع النيل - الزقازيق - الجيزة",
+   "national_id": "26405212108926",
+   "birth_date": "1964-05-21",
+   "governorate": "الجيزة",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_03_rotate90.jpg",
+  "side": "back",
+  "augmentation": "rotate90",
+  "fields": {
+   "name": "منى النجار",
+   "address": "70 شارع النيل - الزقازيق - الجيزة",
+   "national_id": "26405212108926",
+   "birth_date": "1964-05-21",
+   "governorate": "الجيزة",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_03_rotate180.jpg",
+  "side": "back",
+  "augmentation": "rotate180",
+  "fields": {
+   "name": "منى النجار",
+   "address": "70 شارع النيل - الزقازيق - الجيزة",
+   "national_id": "26405212108926",
+   "birth_date": "1964-05-21",
+   "governorate": "الجيزة",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_03_rotate270.jpg",
+  "side": "back",
+  "augmentation": "rotate270",
+  "fields": {
+   "name": "منى النجار",
+   "address": "70 شارع النيل - الزقازيق - الجيزة",
+   "national_id": "26405212108926",
+   "birth_date": "1964-05-21",
+   "governorate": "الجيزة",
+   "gender": "female",
+   "marital_status": "ارملة",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_04_clean.jpg",
+  "side": "back",
+  "augmentation": "clean",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "31 شارع الجلاء - مدينة نصر - أسوان",
+   "national_id": "27610062847420",
+   "birth_date": "1976-10-06",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "متزوجة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_04_skew.jpg",
+  "side": "back",
+  "augmentation": "skew",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "31 شارع الجلاء - مدينة نصر - أسوان",
+   "national_id": "27610062847420",
+   "birth_date": "1976-10-06",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "متزوجة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_04_lowlight.jpg",
+  "side": "back",
+  "augmentation": "lowlight",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "31 شارع الجلاء - مدينة نصر - أسوان",
+   "national_id": "27610062847420",
+   "birth_date": "1976-10-06",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "متزوجة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_04_blur.jpg",
+  "side": "back",
+  "augmentation": "blur",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "31 شارع الجلاء - مدينة نصر - أسوان",
+   "national_id": "27610062847420",
+   "birth_date": "1976-10-06",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "متزوجة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_04_cropped.jpg",
+  "side": "back",
+  "augmentation": "cropped",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "31 شارع الجلاء - مدينة نصر - أسوان",
+   "national_id": "27610062847420",
+   "birth_date": "1976-10-06",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "متزوجة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_04_rotate90.jpg",
+  "side": "back",
+  "augmentation": "rotate90",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "31 شارع الجلاء - مدينة نصر - أسوان",
+   "national_id": "27610062847420",
+   "birth_date": "1976-10-06",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "متزوجة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_04_rotate180.jpg",
+  "side": "back",
+  "augmentation": "rotate180",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "31 شارع الجلاء - مدينة نصر - أسوان",
+   "national_id": "27610062847420",
+   "birth_date": "1976-10-06",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "متزوجة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_04_rotate270.jpg",
+  "side": "back",
+  "augmentation": "rotate270",
+  "fields": {
+   "name": "ايات مصطفى",
+   "address": "31 شارع الجلاء - مدينة نصر - أسوان",
+   "national_id": "27610062847420",
+   "birth_date": "1976-10-06",
+   "governorate": "أسوان",
+   "gender": "female",
+   "marital_status": "متزوجة",
+   "religion": "مسلم",
+   "profession": "محاسب"
+  }
+ },
+ {
+  "image": "back_05_clean.jpg",
+  "side": "back",
+  "augmentation": "clean",
+  "fields": {
+   "name": "اسلام الجندي",
+   "address": "83 شارع الثورة - سموحة - الأقصر",
+   "national_id": "27312162984911",
+   "birth_date": "1973-12-16",
+   "governorate": "الأقصر",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_05_skew.jpg",
+  "side": "back",
+  "augmentation": "skew",
+  "fields": {
+   "name": "اسلام الجندي",
+   "address": "83 شارع الثورة - سموحة - الأقصر",
+   "national_id": "27312162984911",
+   "birth_date": "1973-12-16",
+   "governorate": "الأقصر",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_05_lowlight.jpg",
+  "side": "back",
+  "augmentation": "lowlight",
+  "fields": {
+   "name": "اسلام الجندي",
+   "address": "83 شارع الثورة - سموحة - الأقصر",
+   "national_id": "27312162984911",
+   "birth_date": "1973-12-16",
+   "governorate": "الأقصر",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_05_blur.jpg",
+  "side": "back",
+  "augmentation": "blur",
+  "fields": {
+   "name": "اسلام الجندي",
+   "address": "83 شارع الثورة - سموحة - الأقصر",
+   "national_id": "27312162984911",
+   "birth_date": "1973-12-16",
+   "governorate": "الأقصر",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_05_cropped.jpg",
+  "side": "back",
+  "augmentation": "cropped",
+  "fields": {
+   "name": "اسلام الجندي",
+   "address": "83 شارع الثورة - سموحة - الأقصر",
+   "national_id": "27312162984911",
+   "birth_date": "1973-12-16",
+   "governorate": "الأقصر",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_05_rotate90.jpg",
+  "side": "back",
+  "augmentation": "rotate90",
+  "fields": {
+   "name": "اسلام الجندي",
+   "address": "83 شارع الثورة - سموحة - الأقصر",
+   "national_id": "27312162984911",
+   "birth_date": "1973-12-16",
+   "governorate": "الأقصر",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_05_rotate180.jpg",
+  "side": "back",
+  "augmentation": "rotate180",
+  "fields": {
+   "name": "اسلام الجندي",
+   "address": "83 شارع الثورة - سموحة - الأقصر",
+   "national_id": "27312162984911",
+   "birth_date": "1973-12-16",
+   "governorate": "الأقصر",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ },
+ {
+  "image": "back_05_rotate270.jpg",
+  "side": "back",
+  "augmentation": "rotate270",
+  "fields": {
+   "name": "اسلام الجندي",
+   "address": "83 شارع الثورة - سموحة - الأقصر",
+   "national_id": "27312162984911",
+   "birth_date": "1973-12-16",
+   "governorate": "الأقصر",
+   "gender": "male",
+   "marital_status": "اعزب",
+   "religion": "مسيحي",
+   "profession": "فني كهرباء"
+  }
+ }
+]

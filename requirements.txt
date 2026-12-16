@@ -1,0 +1,13 @@
+# core
+numpy>=1.26
+opencv-python-headless>=4.9
+pillow>=10.0
+pytesseract>=0.3.10
+# demo
+streamlit>=1.30
+# tests
+pytest>=8.0
+# optional engines (install the one you benchmark; each pulls its own runtime)
+# easyocr>=1.7        (needs torch)
+# paddlepaddle==2.6.2 (needs numpy<2)
+# paddleocr==2.7.3

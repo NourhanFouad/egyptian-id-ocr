@@ -1,0 +1,319 @@
+{
+ "engines": [
+  {
+   "engine": "ensemble",
+   "available": true,
+   "images": 12,
+   "fields": {
+    "name": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "address": {
+     "accuracy": 100.0,
+     "n": 12
+    },
+    "national_id": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "birth_date": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "governorate": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "gender": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "marital_status": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "religion": {
+     "accuracy": 83.3,
+     "n": 6
+    },
+    "profession": {
+     "accuracy": 100.0,
+     "n": 6
+    }
+   },
+   "by_augmentation": {
+    "clean": {
+     "accuracy": 100.0,
+     "n": 20
+    },
+    "lowlight": {
+     "accuracy": 95.0,
+     "n": 20
+    },
+    "skew": {
+     "accuracy": 100.0,
+     "n": 20
+    }
+   },
+   "overall_accuracy": 98.3,
+   "seconds_per_image": {
+    "median": 12.46,
+    "mean": 13.5,
+    "max": 25.29
+   }
+  },
+  {
+   "engine": "easyocr+refine",
+   "available": true,
+   "images": 12,
+   "fields": {
+    "name": {
+     "accuracy": 66.7,
+     "n": 6
+    },
+    "address": {
+     "accuracy": 100.0,
+     "n": 12
+    },
+    "national_id": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "birth_date": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "governorate": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "gender": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "marital_status": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "religion": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "profession": {
+     "accuracy": 66.7,
+     "n": 6
+    }
+   },
+   "by_augmentation": {
+    "clean": {
+     "accuracy": 95.0,
+     "n": 20
+    },
+    "lowlight": {
+     "accuracy": 90.0,
+     "n": 20
+    },
+    "skew": {
+     "accuracy": 95.0,
+     "n": 20
+    }
+   },
+   "overall_accuracy": 93.3,
+   "seconds_per_image": {
+    "median": 9.55,
+    "mean": 10.45,
+    "max": 20.0
+   }
+  },
+  {
+   "engine": "easyocr",
+   "available": true,
+   "images": 12,
+   "fields": {
+    "name": {
+     "accuracy": 66.7,
+     "n": 6
+    },
+    "address": {
+     "accuracy": 100.0,
+     "n": 12
+    },
+    "national_id": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "birth_date": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "governorate": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "gender": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "marital_status": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "religion": {
+     "accuracy": 83.3,
+     "n": 6
+    },
+    "profession": {
+     "accuracy": 66.7,
+     "n": 6
+    }
+   },
+   "by_augmentation": {
+    "clean": {
+     "accuracy": 95.0,
+     "n": 20
+    },
+    "lowlight": {
+     "accuracy": 85.0,
+     "n": 20
+    },
+    "skew": {
+     "accuracy": 95.0,
+     "n": 20
+    }
+   },
+   "overall_accuracy": 91.7,
+   "seconds_per_image": {
+    "median": 8.14,
+    "mean": 8.34,
+    "max": 10.14
+   }
+  },
+  {
+   "engine": "tesseract",
+   "available": true,
+   "images": 12,
+   "fields": {
+    "name": {
+     "accuracy": 66.7,
+     "n": 6
+    },
+    "address": {
+     "accuracy": 100.0,
+     "n": 12
+    },
+    "national_id": {
+     "accuracy": 0.0,
+     "n": 6
+    },
+    "birth_date": {
+     "accuracy": 0.0,
+     "n": 6
+    },
+    "governorate": {
+     "accuracy": 0.0,
+     "n": 6
+    },
+    "gender": {
+     "accuracy": 0.0,
+     "n": 6
+    },
+    "marital_status": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "religion": {
+     "accuracy": 83.3,
+     "n": 6
+    },
+    "profession": {
+     "accuracy": 100.0,
+     "n": 6
+    }
+   },
+   "by_augmentation": {
+    "clean": {
+     "accuracy": 60.0,
+     "n": 20
+    },
+    "lowlight": {
+     "accuracy": 50.0,
+     "n": 20
+    },
+    "skew": {
+     "accuracy": 55.0,
+     "n": 20
+    }
+   },
+   "overall_accuracy": 55.0,
+   "seconds_per_image": {
+    "median": 2.56,
+    "mean": 2.63,
+    "max": 2.94
+   }
+  },
+  {
+   "engine": "paddle",
+   "available": true,
+   "images": 12,
+   "fields": {
+    "name": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "address": {
+     "accuracy": 33.3,
+     "n": 12
+    },
+    "national_id": {
+     "accuracy": 0.0,
+     "n": 6
+    },
+    "birth_date": {
+     "accuracy": 0.0,
+     "n": 6
+    },
+    "governorate": {
+     "accuracy": 0.0,
+     "n": 6
+    },
+    "gender": {
+     "accuracy": 0.0,
+     "n": 6
+    },
+    "marital_status": {
+     "accuracy": 100.0,
+     "n": 6
+    },
+    "religion": {
+     "accuracy": 83.3,
+     "n": 6
+    },
+    "profession": {
+     "accuracy": 100.0,
+     "n": 6
+    }
+   },
+   "by_augmentation": {
+    "clean": {
+     "accuracy": 40.0,
+     "n": 20
+    },
+    "lowlight": {
+     "accuracy": 50.0,
+     "n": 20
+    },
+    "skew": {
+     "accuracy": 45.0,
+     "n": 20
+    }
+   },
+   "overall_accuracy": 45.0,
+   "seconds_per_image": {
+    "median": 0.36,
+    "mean": 0.4,
+    "max": 0.74
+   }
+  }
+ ]
+}
