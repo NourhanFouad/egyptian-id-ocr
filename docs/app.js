@@ -8,7 +8,7 @@
  * the downloads of the engine and the language data from the CDN.
  */
 import Tesseract from "https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.esm.min.js";
-import * as core from "./demo-core.js";
+import * as core from "./demo-core.js?v=3";
 
 // the ESM build exports the namespace as default, not named exports
 const { createWorker } = Tesseract;
