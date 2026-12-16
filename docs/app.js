@@ -7,8 +7,11 @@
  * photo, no analytics, no storage: the only network requests this page makes are
  * the downloads of the engine and the language data from the CDN.
  */
-import { createWorker } from "https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.esm.min.js";
+import Tesseract from "https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.esm.min.js";
 import * as core from "./demo-core.js";
+
+// the ESM build exports the namespace as default, not named exports
+const { createWorker } = Tesseract;
 
 const CDN = "https://cdn.jsdelivr.net/npm";
 const LANGS = "https://tessdata.projectnaptha.com/4.0.0";
