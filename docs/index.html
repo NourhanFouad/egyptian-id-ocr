@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval' 'unsafe-eval'; worker-src 'self' blob: https://cdn.jsdelivr.net; connect-src https://cdn.jsdelivr.net https://tessdata.projectnaptha.com; style-src 'self' 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>قارئ البطاقة الشخصية — نسخة المتصفح</title>
+<style>
+  :root {
+    --ink: #14181f;
+    --muted: #5d6b7d;
+    --line: #dfe5ec;
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --ok: #0f7a4a;
+    --okbg: #e8f6ee;
+    --warn: #9a5b00;
+    --warnbg: #fdf1dd;
+    --accent: #1652a8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0 0 40px;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, "Segoe UI", "Noto Naskh Arabic", "Noto Sans Arabic", Tahoma, sans-serif;
+  }
+  header { background: var(--card); border-bottom: 1px solid var(--line); padding: 20px 16px 16px; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 17px; margin: 28px 0 8px; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0; }
+  .badge {
+    display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 999px;
+    background: #eaf1fb; color: var(--accent); vertical-align: middle; margin-inline-start: 6px;
+  }
+  .privacy {
+    margin: 12px 0 0; padding: 10px 12px; border-radius: 10px;
+    background: var(--okbg); color: var(--ok); font-size: 14px; font-weight: 600;
+  }
+  main { padding-top: 18px; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 14px 0; }
+  .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .actions .wide { grid-column: 1 / -1; }
+  label.btn, button.btn {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 13px 12px; border-radius: 12px; border: 1px solid var(--line);
+    background: var(--card); color: var(--ink); font: inherit; font-weight: 600;
+    cursor: pointer; text-align: center; -webkit-tap-highlight-color: transparent;
+  }
+  label.btn.primary, button.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  input[type=file] { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+  .hint { color: var(--muted); font-size: 13px; margin: 10px 0 0; }
+  #status { min-height: 22px; color: var(--muted); font-size: 14px; margin: 10px 0 0; }
+  .spinner {
+    width: 15px; height: 15px; border-radius: 50%; display: inline-block; vertical-align: -2px;
+    border: 2px solid var(--line); border-top-color: var(--accent); animation: spin 0.8s linear infinite;
+    margin-inline-end: 6px;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .verdict { display: none; border-radius: 12px; padding: 12px 14px; margin: 14px 0; font-size: 15px; }
+  .verdict.ok { display: block; background: var(--okbg); color: var(--ok); }
+  .verdict.warn { display: block; background: var(--warnbg); color: var(--warn); }
+  .verdict strong { display: block; margin-bottom: 2px; }
+  .verdict span { font-weight: 400; font-size: 14px; }
+  #reasons ul { margin: 6px 0 0; padding-inline-start: 18px; color: var(--muted); font-size: 13px; }
+  #card { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); display: block; }
+  .caption { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+  .field { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .field:last-child { border-bottom: 0; }
+  .fhead { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .flabel { font-weight: 600; }
+  .flabel em { display: block; font-style: normal; font-weight: 400; color: var(--muted); font-size: 12px; }
+  .fvalue { font-size: 17px; margin: 4px 0 6px; word-break: break-word; }
+  .bar { height: 5px; border-radius: 999px; background: #eef1f5; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--ok); border-radius: 999px; }
+  .conf { font-size: 12px; font-weight: 700; padding: 1px 7px; border-radius: 999px; white-space: nowrap; }
+  .conf.high { background: var(--okbg); color: var(--ok); }
+  .conf.mid { background: var(--warnbg); color: var(--warn); }
+  .conf.low { background: #fdeaea; color: #a11c1c; }
+  .drow { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px dashed var(--line); font-size: 15px; }
+  .drow:last-child { border-bottom: 0; }
+  .drow span { color: var(--muted); }
+  details { margin-top: 10px; }
+  summary { cursor: pointer; color: var(--accent); font-size: 14px; }
+  .rawline { display: flex; gap: 8px; align-items: baseline; font-size: 13px; padding: 3px 0; border-bottom: 1px dotted var(--line); }
+  .rawline span:last-child { word-break: break-word; }
+  .muted { color: var(--muted); font-size: 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 8px; }
+  th, td { text-align: start; padding: 7px 6px; border-bottom: 1px solid var(--line); }
+  th { font-weight: 700; font-size: 13px; color: var(--muted); }
+  td.num, th.num { text-align: center; white-space: nowrap; }
+  .honest { background: #fffdf6; border: 1px solid #f0e2c2; }
+  .honest h2 { margin-top: 0; }
+  code { background: #eef1f5; padding: 1px 5px; border-radius: 5px; font-size: 13px; direction: ltr; display: inline-block; }
+  pre { background: #14181f; color: #e8edf3; padding: 12px; border-radius: 10px; overflow-x: auto; font-size: 13px; direction: ltr; text-align: left; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 22px; }
+  a { color: var(--accent); }
+  #netlist { direction: ltr; text-align: left; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>قارئ البطاقة الشخصية <span class="badge">نسخة المتصفح</span></h1>
+    <p class="sub">بتقرا الاسم والعنوان والرقم القومي من صورة البطاقة، وبتطلع تاريخ الميلاد والمحافظة والنوع من الرقم نفسه.</p>
+    <p class="privacy">كل حاجة بتحصل على جهازك: الصورة والنص مابيخرجوش من المتصفح ولا بيترفعوا لأي مكان.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="panel">
+    <div class="actions">
+      <label class="btn primary wide" for="camera">صوّر البطاقة بالكاميرا</label>
+      <input id="camera" type="file" accept="image/*" capture="environment">
+      <label class="btn" for="file">اختار صورة من الجهاز</label>
+      <input id="file" type="file" accept="image/*">
+      <button class="btn wide" data-sample="sample-front.jpg">جرّب على بطاقة تجريبية (وش)</button>
+      <button class="btn wide" data-sample="sample-back.jpg">جرّب على بطاقة تجريبية (ضهر)</button>
+    </div>
+    <p id="status"></p>
+    <p class="hint">البطاقات التجريبية دي مولّدة بالكود في <code>scripts/make_samples.py</code>، كل الأسماء والأرقام فيها وهمية.</p>
+  </div>
+
+  <div id="result" hidden>
+    <div id="verdict" class="verdict"></div>
+    <div id="reasons"></div>
+
+    <div class="panel">
+      <h2 style="margin-top:0">الصورة بعد التصحيح</h2>
+      <canvas id="card"></canvas>
+      <p id="cardCaption" class="caption"></p>
+    </div>
+
+    <div class="panel">
+      <h2 style="margin-top:0">الحقول</h2>
+      <div id="fields"></div>
+    </div>
+
+    <div class="panel">
+      <h2 style="margin-top:0">اللي طلع من الرقم القومي</h2>
+      <div id="derived"></div>
+    </div>
+
+    <div class="panel">
+      <details>
+        <summary>النص اللي المحرك قراه، سطر سطر</summary>
+        <div id="raw"></div>
+      </details>
+    </div>
+  </div>
+
+  <div class="panel honest">
+    <h2>الأرقام الحقيقية، بصراحة</h2>
+    <p class="muted">
+      نسخة المتصفح دي محرك أخف من النسخة الكاملة: نفس عائلة Tesseract بس شغالة في المتصفح.
+      الرقم القومي في البطاقة مكتوب بالأرقام العربية (٠١٢٣٤٥٦٧٨٩) وTesseract مابيقراهاش صح،
+      فالحقول اللي بتتطلع من الرقم (تاريخ الميلاد، المحافظة، النوع) بتفشل هنا.
+      النسخة الكاملة بتستخدم EasyOCR للرقم وبتقراه ١٠٠٪.
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>القراءة</th>
+          <th class="num">المجموع</th>
+          <th class="num">الاسم</th>
+          <th class="num">العنوان</th>
+          <th class="num">الرقم القومي</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>نسخة المتصفح (الصفحة دي)</strong><br><span class="muted">tesseract.js + الخطوات اللي هنا</span></td>
+          <td class="num"><strong>58.3%</strong></td>
+          <td class="num">83%</td>
+          <td class="num">100%</td>
+          <td class="num">0%</td>
+        </tr>
+        <tr>
+          <td>النسخة المحلية: Tesseract<br><span class="muted">نفس المحرك، من غير المتصفح</span></td>
+          <td class="num">55.0%</td>
+          <td class="num">67%</td>
+          <td class="num">100%</td>
+          <td class="num">0%</td>
+        </tr>
+        <tr>
+          <td>النسخة المحلية: EasyOCR</td>
+          <td class="num">91.7%</td>
+          <td class="num">67%</td>
+          <td class="num">100%</td>
+          <td class="num">100%</td>
+        </tr>
+        <tr>
+          <td><strong>النسخة المحلية الكاملة: EasyOCR + Tesseract</strong></td>
+          <td class="num"><strong>98.3%</strong></td>
+          <td class="num">100%</td>
+          <td class="num">100%</td>
+          <td class="num">100%</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="muted" style="margin-top:10px">
+      كل الأرقام دي مقاسة على نفس الـ١٢ صورة تجريبية (وشين وضهرين، كل واحدة عادية ومايلة وإضاءة ضعيفة)،
+      وبنفس طريقة الحساب: الحقل يتحسب صح بس لو طابق النص بعد التطبيع. صفر الرقم القومي مش غلطة في
+      الصفحة، دي حدود المحرك في المتصفح.
+    </p>
+    <p class="muted">
+      النسخة الكاملة بتشتغل محليًا بأمر واحد:
+    </p>
+    <pre>pip install -r requirements.txt
+python -m egyptian_id_ocr.cli photo.jpg --engine ensemble</pre>
+    <p class="muted">الكود والأرقام كلها في المستودع: <a href="https://github.com/NourhanFouad/egyptian-id-ocr">github.com/NourhanFouad/egyptian-id-ocr</a></p>
+  </div>
+
+  <div class="panel">
+    <h2 style="margin-top:0">اتأكد بنفسك إن مفيش حاجة بتطلع من الجهاز</h2>
+    <p class="muted">
+      الصفحة دي مابتعملش أي طلب شبكة غير تحميل المحرك واللغة من CDN. مفيش رفع للصورة،
+      مفيش تحليلات، مفيش تخزين محلي. زرار تحت بيعرض كل الطلبات اللي الصفحة عملتها.
+    </p>
+    <button class="btn" id="netcheck">اعرض طلبات الشبكة (<span id="netcount">0</span>)</button>
+    <div id="netlist" style="margin-top:10px"></div>
+  </div>
+
+  <footer>
+    <p>المشروع: قراءة البطاقة الشخصية المصرية بـ OCR عربي — كشف البطاقة، تصحيح المنظور، استخراج الحقول، والتحقق من الرقم القومي.</p>
+  </footer>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

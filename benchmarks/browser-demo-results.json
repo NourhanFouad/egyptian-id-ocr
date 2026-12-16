@@ -1,0 +1,340 @@
+{
+ "engine": "tesseract.js 5 (Arabic traineddata), browser demo pipeline",
+ "photos": 12,
+ "overall_accuracy": 58.3,
+ "readings": 60,
+ "readings_exact": 35,
+ "median_seconds": 1.1,
+ "fields": {
+  "name": {
+   "accuracy": 83.3,
+   "n": 6
+  },
+  "address": {
+   "accuracy": 100,
+   "n": 12
+  },
+  "national_id": {
+   "accuracy": 0,
+   "n": 6
+  },
+  "birth_date": {
+   "accuracy": 0,
+   "n": 6
+  },
+  "governorate": {
+   "accuracy": 0,
+   "n": 6
+  },
+  "gender": {
+   "accuracy": 0,
+   "n": 6
+  },
+  "marital_status": {
+   "accuracy": 100,
+   "n": 6
+  },
+  "religion": {
+   "accuracy": 100,
+   "n": 6
+  },
+  "profession": {
+   "accuracy": 100,
+   "n": 6
+  }
+ },
+ "images": [
+  {
+   "image": "front_00_clean.jpg",
+   "side": "front",
+   "augmentation": "clean",
+   "seconds": 1.7,
+   "detection": "mask",
+   "rotation": 0,
+   "scored": {
+    "name": false,
+    "address": true,
+    "national_id": false,
+    "birth_date": false,
+    "governorate": false,
+    "gender": false
+   },
+   "fields": {
+    "name": "مصطفى الشا مي",
+    "national_id": "17161617917",
+    "address": "66 شارع الجيش - المعادي - الإسكندرية",
+    "birth_place": "الإسكندرية"
+   },
+   "reasons": [
+    "national ID: no 14-digit run found"
+   ]
+  },
+  {
+   "image": "front_00_skew.jpg",
+   "side": "front",
+   "augmentation": "skew",
+   "seconds": 1.2,
+   "detection": "mask",
+   "rotation": 0,
+   "scored": {
+    "name": true,
+    "address": true,
+    "national_id": false,
+    "birth_date": false,
+    "governorate": false,
+    "gender": false
+   },
+   "fields": {
+    "name": "مصطفى الشامي",
+    "national_id": "169617191",
+    "address": "66 شارع الجيش - المعادي - الإسكندرية",
+    "birth_place": "الإسكندرية"
+   },
+   "reasons": [
+    "national ID: no 14-digit run found"
+   ]
+  },
+  {
+   "image": "front_00_lowlight.jpg",
+   "side": "front",
+   "augmentation": "lowlight",
+   "seconds": 1.2,
+   "detection": "mask",
+   "rotation": 0,
+   "scored": {
+    "name": true,
+    "address": true,
+    "national_id": false,
+    "birth_date": false,
+    "governorate": false,
+    "gender": false
+   },
+   "fields": {
+    "name": "مصطفى الشامي",
+    "national_id": "71610601771917",
+    "address": "66 شارع الجيش - المعادي - الإسكندرية",
+    "birth_place": "الإسكندرية"
+   },
+   "reasons": [
+    "national ID: no 14-digit run found"
+   ]
+  },
+  {
+   "image": "back_00_clean.jpg",
+   "side": "back",
+   "augmentation": "clean",
+   "seconds": 1,
+   "detection": "mask",
+   "rotation": 0,
+   "scored": {
+    "address": true,
+    "marital_status": true,
+    "religion": true,
+    "profession": true
+   },
+   "fields": {
+    "address": "58 شارع الهرم - المعادي - أسوان",
+    "marital_status": "عزباء",
+    "religion": "مسلم",
+    "profession": "طالب",
+    "issue_office": "سجل مدني أسوان"
+   },
+   "reasons": [
+    "national ID: no 14-digit run found"
+   ]
+  },
+  {
+   "image": "back_00_skew.jpg",
+   "side": "back",
+   "augmentation": "skew",
+   "seconds": 0.8,
+   "detection": "mask",
+   "rotation": 0,
+   "scored": {
+    "address": true,
+    "marital_status": true,
+    "religion": true,
+    "profession": true
+   },
+   "fields": {
+    "address": "58 شارع الهرم - المعادي - أسوان",
+    "marital_status": "عزباء",
+    "religion": "مسلم",
+    "profession": "طالب",
+    "issue_office": "سجل مدني أسوان"
+   },
+   "reasons": [
+    "national ID: no 14-digit run found"
+   ]
+  },
+  {
+   "image": "back_00_lowlight.jpg",
+   "side": "back",
+   "augmentation": "lowlight",
+   "seconds": 1.1,
+   "detection": "mask",
+   "rotation": 0,
+   "scored": {
+    "address": true,
+    "marital_status": true,
+    "religion": true,
+    "profession": true
+   },
+   "fields": {
+    "address": "58 شارع الهرم - المعادي - أسوان",
+    "marital_status": "عزباء",
+    "religion": "مسلم",
+    "profession": "طالب",
+    "issue_office": "سجل مدني أسوان"
+   },
+   "reasons": [
+    "national ID: no 14-digit run found"
+   ]
+  },
+  {
+   "image": "front_01_clean.jpg",
+   "side": "front",
+   "augmentation": "clean",
+   "seconds": 0.8,
+   "detection": "mask",
+   "rotation": 0,
+   "scored": {
+    "name": true,
+    "address": true,
+    "national_id": false,
+    "birth_date": false,
+    "governorate": false,
+    "gender": false
+   },
+   "fields": {
+    "name": "محمود الجندي",
+    "national_id": "26001191710600",
+    "address": "22 شارع الجمهورية - سموحة - المنيا",
+    "birth_place": "المنيا"
+   },
+   "reasons": []
+  },
+  {
+   "image": "front_01_skew.jpg",
+   "side": "front",
+   "augmentation": "skew",
+   "seconds": 1.2,
+   "detection": "mask",
+   "rotation": 0,
+   "scored": {
+    "name": true,
+    "address": true,
+    "national_id": false,
+    "birth_date": false,
+    "governorate": false,
+    "gender": false
+   },
+   "fields": {
+    "name": "محمود الجندى",
+    "national_id": "7160016170119",
+    "address": "22 شارع الجمهورية - سموحة - المنيا",
+    "birth_place": "المنيا"
+   },
+   "reasons": [
+    "national ID: no 14-digit run found"
+   ]
+  },
+  {
+   "image": "front_01_lowlight.jpg",
+   "side": "front",
+   "augmentation": "lowlight",
+   "seconds": 1.1,
+   "detection": "mask",
+   "rotation": 0,
+   "scored": {
+    "name": true,
+    "address": true,
+    "national_id": false,
+    "birth_date": false,
+    "governorate": false,
+    "gender": false
+   },
+   "fields": {
+    "name": "محمود الجندي",
+    "national_id": "61001197717601",
+    "address": "22 شارع الجمهورية - سموحة - المنيا",
+    "birth_place": "المنيا"
+   },
+   "reasons": [
+    "national ID: century digit 6 is not 2 or 3; governorate code 77 is not a known code"
+   ]
+  },
+  {
+   "image": "back_01_clean.jpg",
+   "side": "back",
+   "augmentation": "clean",
+   "seconds": 1,
+   "detection": "mask",
+   "rotation": 0,
+   "scored": {
+    "address": true,
+    "marital_status": true,
+    "religion": true,
+    "profession": true
+   },
+   "fields": {
+    "address": "66 شارع الجيش - طنطا - الفيوم",
+    "marital_status": "اعزب",
+    "religion": "مسلم",
+    "profession": "فني كهرباء",
+    "issue_office": "سجل مدني الفيوم"
+   },
+   "reasons": [
+    "national ID: no 14-digit run found"
+   ]
+  },
+  {
+   "image": "back_01_skew.jpg",
+   "side": "back",
+   "augmentation": "skew",
+   "seconds": 0.8,
+   "detection": "mask",
+   "rotation": 0,
+   "scored": {
+    "address": true,
+    "marital_status": true,
+    "religion": true,
+    "profession": true
+   },
+   "fields": {
+    "address": "66 شارع الجيش - طنطا - الفيوم",
+    "marital_status": "اعزب",
+    "religion": "مسلم",
+    "profession": "فني كهرباء",
+    "issue_office": "سجل مدني الفيوم"
+   },
+   "reasons": [
+    "national ID: no 14-digit run found"
+   ]
+  },
+  {
+   "image": "back_01_lowlight.jpg",
+   "side": "back",
+   "augmentation": "lowlight",
+   "seconds": 1.1,
+   "detection": "mask",
+   "rotation": 0,
+   "scored": {
+    "address": true,
+    "marital_status": true,
+    "religion": true,
+    "profession": true
+   },
+   "fields": {
+    "address": "66 شارع الجيش - طنطا - الفيوم",
+    "marital_status": "اعزب",
+    "religion": "مسلم",
+    "profession": "فني كهرباء",
+    "issue_office": "سجل مدني الفيوم"
+   },
+   "reasons": [
+    "national ID: no 14-digit run found"
+   ]
+  }
+ ]
+}
